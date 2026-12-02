@@ -17,7 +17,7 @@ const DEFAULT_DB = {
     pixKey: 'temperoesabor@exemplo.com',
     pixName: 'TEMPERO E SABOR',
     pixCity: 'POCOS DE CALDAS',
-    siteUrl: '',                        // link do site publicado (deixe vazio até ter o domínio)
+    siteUrl: 'https://andrezanqueta40-stack.github.io/tempero-e-sabor/',                        // link do site publicado (deixe vazio até ter o domínio)
     cutoff: '13:30',                    // horário limite de pedidos
     mode: 'auto',                       // auto | open | closed
     preorder: true,                     // aceita encomenda para o próximo dia quando fechado
