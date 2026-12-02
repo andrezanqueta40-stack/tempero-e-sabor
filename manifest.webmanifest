@@ -1,0 +1,13 @@
+{
+  "name": "Tempero & Sabor – Marmitaria",
+  "short_name": "Tempero & Sabor",
+  "start_url": "./#prato-do-dia",
+  "display": "standalone",
+  "background_color": "#fff8ee",
+  "theme_color": "#bc5a10",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
